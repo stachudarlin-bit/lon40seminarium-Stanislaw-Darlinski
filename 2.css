@@ -1,0 +1,46 @@
+body{
+    background:#fff8dc;
+    font-family:Arial;
+}
+
+h1{
+    text-align:center;
+    color:red;
+}
+
+.container{
+    width:900px;
+    margin:auto;
+    border:2px solid gray;
+    border-radius:15px;
+    padding:20px;
+}
+
+.box{
+    width:40%;
+    background:#f5ef9e;
+    border:2px solid steelblue;
+    border-radius:15px;
+    padding:15px;
+    margin:15px;
+    display:inline-block;
+    vertical-align:top;
+}
+
+input{
+    width:95%;
+    padding:6px;
+    margin:5px 0;
+}
+
+button{
+    padding:6px 15px;
+    margin-top:5px;
+}
+
+.wynik{
+    text-align:center;
+    font-size:18px;
+    font-weight:bold;
+    margin-top:20px;
+}
